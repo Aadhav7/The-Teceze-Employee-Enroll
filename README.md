@@ -1,5 +1,5 @@
 # Employee Management System
-
+Assignment for Teceze intern recruitment
 A simple CRUD web application for managing employee records.
 
 ## Features
